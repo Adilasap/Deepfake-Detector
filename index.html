@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DeepGuard — AI Deepfake Detection</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,Arial,sans-serif;background:#06111f;color:#f8fafc;line-height:1.5}a{text-decoration:none;color:inherit}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;max-width:1180px;margin:auto;padding:0 24px}.logo{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800}.mark{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(135deg,#67e8f9,#5eead4);color:#05202a}.links{display:flex;gap:30px;color:#9aaabd;font-size:14px}.links a:hover{color:white}.navbtn{padding:10px 17px;border:1px solid #28415b;border-radius:9px;font-size:14px}.hero{max-width:1180px;margin:auto;padding:105px 24px 80px;display:grid;grid-template-columns:1.1fr .9fr;gap:65px;align-items:center}.eyebrow{color:#5eead4;font-size:13px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:18px}.hero h1{font-size:64px;line-height:1.02;letter-spacing:-3px;max-width:700px}.hero h1 span{background:linear-gradient(90deg,#67e8f9,#5eead4);-webkit-background-clip:text;color:transparent}.hero p{color:#9aaabd;font-size:18px;max-width:610px;margin:24px 0 32px}.actions{display:flex;gap:12px;align-items:center}.primary{background:linear-gradient(135deg,#67e8f9,#5eead4);color:#05202a;padding:14px 22px;border-radius:10px;font-weight:800}.secondary{border:1px solid #29435d;padding:13px 21px;border-radius:10px;color:#dbe7f2}.hero-card{background:linear-gradient(145deg,#0d2034,#091725);border:1px solid #203b55;border-radius:20px;padding:22px;box-shadow:0 30px 80px #0005}.card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.dot{color:#5eead4;font-size:12px}.scan{height:290px;border:1px dashed #31516e;border-radius:14px;display:grid;place-items:center;background:radial-gradient(circle,#12304a,#071523 65%);position:relative;overflow:hidden}.scan:after{content:'';position:absolute;left:8%;right:8%;height:2px;background:#5eead4;box-shadow:0 0 18px #5eead4;animation:scan 2.5s infinite}.face{font-size:76px;opacity:.65}.result{margin-top:18px;background:#091522;border-radius:12px;padding:15px;display:flex;justify-content:space-between}.result small{color:#91a2b5}.safe{color:#5eead4;font-weight:800}.trust{max-width:1180px;margin:auto;padding:0 24px 80px}.trust p{text-align:center;color:#73859a;font-size:13px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#20364b;margin-top:25px;border:1px solid #20364b;border-radius:15px;overflow:hidden}.stat{background:#091827;text-align:center;padding:24px}.stat b{font-size:28px}.stat span{display:block;color:#8091a5;font-size:13px;margin-top:4px}.features{max-width:1180px;margin:auto;padding:70px 24px}.section-title{text-align:center;font-size:36px;margin-bottom:12px}.section-sub{text-align:center;color:#91a2b5;margin-bottom:42px}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{background:#0b1a2a;border:1px solid #1c344b;border-radius:15px;padding:27px}.icon{font-size:27px;margin-bottom:18px}.feature h3{margin-bottom:8px}.feature p{color:#8fa1b4;font-size:14px}.footer{border-top:1px solid #172c40;text-align:center;padding:30px;color:#687b90;font-size:13px}@keyframes scan{0%{top:-10%}50%{top:100%}100%{top:-10%}}@media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:65px}.hero h1{font-size:48px}.links{display:none}.feature-grid,.stats{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="nav">
+<a class="logo" href="#"><span class="mark">DG</span> DeepGuard</a>
+<nav class="links"><a href="#how">How it works</a><a href="#technology">Technology</a><a href="#about">About</a></nav>
+<a class="navbtn" href="#detector">Sign in</a>
+</header>
+
+<section class="hero" id="detector">
+<div>
+<div class="eyebrow">AI-powered media authenticity</div>
+<h1>Know what's <span>real.</span><br>Before you trust it.</h1>
+<p>DeepGuard analyzes images for AI-generated and manipulated content, helping people and businesses verify digital media with confidence.</p>
+<div class="actions"><a class="primary" href="#upload">Analyze an image →</a><a class="secondary" href="#how">See how it works</a></div>
+</div>
+<div class="hero-card" id="upload">
+<div class="card-top"><strong>Deepfake Scanner</strong><span class="dot">● SYSTEM ONLINE</span></div>
+<div class="scan"><div class="face">◉</div></div>
+<div class="result"><div><small>Example analysis</small><br><strong>Authenticity score</strong></div><div class="safe">98.7%</div></div>
+</div>
+</section>
+
+<section class="trust">
+<p>BUILT FOR FAST, RELIABLE MEDIA VERIFICATION</p>
+<div class="stats"><div class="stat"><b>98.4%</b><span>Detection accuracy*</span></div><div class="stat"><b>&lt;2 sec</b><span>Average analysis time</span></div><div class="stat"><b>24/7</b><span>Automated monitoring</span></div></div>
+</section>
+
+<section class="features" id="how">
+<h2 class="section-title">A smarter way to verify media</h2>
+<p class="section-sub">Designed to make deepfake detection simple, fast, and understandable.</p>
+<div class="feature-grid">
+<div class="feature"><div class="icon">🔍</div><h3>Deep image analysis</h3><p>Inspect visual artifacts and patterns that can reveal AI-generated or manipulated images.</p></div>
+<div class="feature"><div class="icon">⚡</div><h3>Fast results</h3><p>Get an authenticity assessment in seconds instead of manually investigating every image.</p></div>
+<div class="feature"><div class="icon">🛡️</div><h3>Built for trust</h3><p>Clear confidence scores and explainable signals help you make better decisions.</p></div>
+</div>
+</section>
+
+<footer class="footer">© 2026 DeepGuard · AI-powered deepfake detection</footer>
+</body>
+</html>
